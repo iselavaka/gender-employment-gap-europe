@@ -125,7 +125,7 @@ plot_res_it <- ggplot(italy_residuals, aes(x=year, y=residuals ))+
   theme_minimal()
 
 ggsave(
-  filename = here("output", "figures", "residuals_oves_time_italy.png"),
+  filename = here("output", "figures", "residuals_over_time_italy.png"),
   plot = plot_res_it,
   width = 10,
   height = 6,
