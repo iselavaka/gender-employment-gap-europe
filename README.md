@@ -75,21 +75,37 @@ These findings are exploratory and should be interpreted with caution, particula
 
 gender-employment-gap-europe/
 │
+
 ├── data/
+
 │   ├── raw/
+
 │   └── processed/
+
 │
+
 ├── scripts/
+
 │   ├── 01_data_import.R
+
 │   ├── 02_gender_gap_analysis.R
+
 │   ├── 03_visualization.R
+
 │   ├── 04_regression_models.R
+
 │   └── 05_regression_diagnostics.R
+
 │
+
 ├── output/
+
 │   └── figures/
+
 │
+
 ├── README.md
+
 └── .gitignore
 
 
