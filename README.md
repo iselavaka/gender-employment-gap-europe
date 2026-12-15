@@ -26,35 +26,35 @@ The dataset includes:
 - Sex: male and female
 
 The employment gender gap is calculated as:
-*Gender Employment Gap = Male Employment Rate - Female Employment Rate*
+**Gender Employment Gap = Male Employment Rate - Female Employment Rate**
 
 The gap is expressed in percentage points, a positive value indicates a higher employment rate among men.
 
-*Data Source*: Eurostat - Employment and labour force by sex and age
+**Data Source**: Eurostat - Employment and labour force by sex and age
 
 ## Methodology
 
 The project follows a structured statistical workflow:
 
- 1. *Data collection and preparation*
+ 1. **Data collection and preparation**
      - Retrieval of official Eurostat data.
      - Data import, cleaning and transformation using R.
  
- 2. *Exploratory Data Analysis*
+ 2. **Exploratory Data Analysis**
      - Calculation of gender employment gaps.
      - Comparison across countries.
      - Analysis of trends over time.
 
- 3. *Data Visualization*
+ 3. **Data Visualization**
      - Comparison of Italy and EU employment gaps over time.
      - Cross-country comparison for the latest available year.
      
- 4. *Regression Analysis*
+ 4. **Regression Analysis**
      - Linear regression models to investigate time trends.
      - Quadratic regression models to explore potential non-linear patterns.
      - Comparison of model fit using R-squared and AIC.
 
- 5. *Model Diagnostics*
+ 5. **Model Diagnostics**
      - Residual analysis and diagnostic plots.
      - Assessment of heteroscedasticity, residual distribution and autocorrelation.
      - Durbin-Watson tests and autocorrelation function (ACF) plots.
@@ -74,38 +74,22 @@ These findings are exploratory and should be interpreted with caution, particula
 ## Repository Structure
 
 gender-employment-gap-europe/
-
 │
-
 ├── data/
-
 │   ├── raw/
-
 │   └── processed/
 │
-
 ├── scripts/
-
 │   ├── 01_data_import.R
-
 │   ├── 02_gender_gap_analysis.R
-
 │   ├── 03_visualization.R
-
 │   ├── 04_regression_models.R
-
 │   └── 05_regression_diagnostics.R
-
 │
-
 ├── output/
-
 │   └── figures/
-
 │
-
 ├── README.md
-
 └── .gitignore
 
 
@@ -131,6 +115,6 @@ The data retrieval script requires an internet connection to access Eurostat.
 
 ## Project Status
 
-*In progress.*
+**In progress.**
 
 Data collection, data preparation, exploratory analysis, visualizations, regression modelling and diagnostic analysis have been completed. Further work will focus on consolidating the findings and preparing the final report.
